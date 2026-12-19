@@ -1,0 +1,16 @@
+{
+  "actions.json": "1d729c532f42f5428b2374ebfb2a0c96904085a9cbbf22e1fe0ae2569bc2c940",
+  "panel_val.json.gz": "ffd8707b6ce774c7d7ec640085c0adf6bd9df842a14e76d5d111da4de8fb0c07",
+  "panel128.json": "2b8c088ab91ebde7865e2b9a634cb5a661c79e7194b1ef318c6aae63cb734a28",
+  "local_gold/targets.npz": "179c4d9d9333d25e4d46a9fa409204ad3a3c9226b5eda521bd73309a542af33f",
+  "local_gold/stats.json": "bbd0b6db8e32e1deb37ad62474c6b08e136cc7aec40422ddf9772aceab587a06",
+  "a800_data/READY.json": "faea086da0b05b3f214b1a08764be455ce1ed41770f8159b4123ca0f75227d90",
+  "a800_data/frames7.npy": "d676ea1f4f2df9ffcdc3ecf5cc9cc95794810b3b54c3de15a04d87df6d201f5c",
+  "a800_data/groups.gz": "35702fdfdf227be122a10d8610fac5fe97d77e092a2bd6665417b33d371fb360",
+  "a800_data/instructions.jsonl.gz": "6829fdec6b369618a4bd49d1377296bf5e16638c6fe14af34e3150a0939b71c7",
+  "a800_data/pixel_index.npy": "12348c2a0ff3b2b1668820cddca458db8e5a2f1d9f3689b37a7d3d5f787adfc6",
+  "a800_data/plan.gz": "bdc6d0a480895bd415e34ac9cf171da5951ad8468b728c13cfea5f9fd316eb79",
+  "a800_data/rows.npy": "04faec059b1ba342b01a3ef5dc6de51293acf79f6e3a9a720fd006c010979be4",
+  "a800_data/stats.json": "5813f4ac7905f3868a0574636fe765605306c21aabec8eda9474a2449e14a4f8",
+  "a800_data/tasks.json": "eabb7a9b1ba6fb0f672c0fece78fe1b7866618627c44955627304259c50a7c5a"
+}

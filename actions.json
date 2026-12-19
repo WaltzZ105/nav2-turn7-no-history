@@ -1,0 +1,322 @@
+[
+  {
+    "id": 0,
+    "code": "FFFF",
+    "xy": [
+      0.0,
+      1.0
+    ],
+    "length": 4,
+    "yaw_deg_right": 0
+  },
+  {
+    "id": 1,
+    "code": "LFFF",
+    "xy": [
+      -0.1941142838,
+      0.7244443697
+    ],
+    "length": 4,
+    "yaw_deg_right": -15
+  },
+  {
+    "id": 2,
+    "code": "FLFF",
+    "xy": [
+      -0.1294095226,
+      0.7329629131
+    ],
+    "length": 4,
+    "yaw_deg_right": -15
+  },
+  {
+    "id": 3,
+    "code": "FFLF",
+    "xy": [
+      -0.0647047613,
+      0.7414814566
+    ],
+    "length": 4,
+    "yaw_deg_right": -15
+  },
+  {
+    "id": 4,
+    "code": "FFF",
+    "xy": [
+      0.0,
+      0.75
+    ],
+    "length": 3,
+    "yaw_deg_right": 0
+  },
+  {
+    "id": 5,
+    "code": "FFRF",
+    "xy": [
+      0.0647047613,
+      0.7414814566
+    ],
+    "length": 4,
+    "yaw_deg_right": 15
+  },
+  {
+    "id": 6,
+    "code": "FRFF",
+    "xy": [
+      0.1294095226,
+      0.7329629131
+    ],
+    "length": 4,
+    "yaw_deg_right": 15
+  },
+  {
+    "id": 7,
+    "code": "RFFF",
+    "xy": [
+      0.1941142838,
+      0.7244443697
+    ],
+    "length": 4,
+    "yaw_deg_right": 15
+  },
+  {
+    "id": 8,
+    "code": "LLFF",
+    "xy": [
+      -0.25,
+      0.4330127019
+    ],
+    "length": 4,
+    "yaw_deg_right": -30
+  },
+  {
+    "id": 9,
+    "code": "LFLF",
+    "xy": [
+      -0.1897047613,
+      0.4579878075
+    ],
+    "length": 4,
+    "yaw_deg_right": -30
+  },
+  {
+    "id": 10,
+    "code": "LFF",
+    "xy": [
+      -0.1294095226,
+      0.4829629131
+    ],
+    "length": 3,
+    "yaw_deg_right": -15
+  },
+  {
+    "id": 11,
+    "code": "FLLF",
+    "xy": [
+      -0.125,
+      0.4665063509
+    ],
+    "length": 4,
+    "yaw_deg_right": -30
+  },
+  {
+    "id": 12,
+    "code": "FLF",
+    "xy": [
+      -0.0647047613,
+      0.4914814566
+    ],
+    "length": 3,
+    "yaw_deg_right": -15
+  },
+  {
+    "id": 13,
+    "code": "FF",
+    "xy": [
+      0.0,
+      0.5
+    ],
+    "length": 2,
+    "yaw_deg_right": 0
+  },
+  {
+    "id": 14,
+    "code": "FRF",
+    "xy": [
+      0.0647047613,
+      0.4914814566
+    ],
+    "length": 3,
+    "yaw_deg_right": 15
+  },
+  {
+    "id": 15,
+    "code": "FRRF",
+    "xy": [
+      0.125,
+      0.4665063509
+    ],
+    "length": 4,
+    "yaw_deg_right": 30
+  },
+  {
+    "id": 16,
+    "code": "RFF",
+    "xy": [
+      0.1294095226,
+      0.4829629131
+    ],
+    "length": 3,
+    "yaw_deg_right": 15
+  },
+  {
+    "id": 17,
+    "code": "RFRF",
+    "xy": [
+      0.1897047613,
+      0.4579878075
+    ],
+    "length": 4,
+    "yaw_deg_right": 30
+  },
+  {
+    "id": 18,
+    "code": "RRFF",
+    "xy": [
+      0.25,
+      0.4330127019
+    ],
+    "length": 4,
+    "yaw_deg_right": 30
+  },
+  {
+    "id": 19,
+    "code": "LLLF",
+    "xy": [
+      -0.1767766953,
+      0.1767766953
+    ],
+    "length": 4,
+    "yaw_deg_right": -45
+  },
+  {
+    "id": 20,
+    "code": "LLF",
+    "xy": [
+      -0.125,
+      0.2165063509
+    ],
+    "length": 3,
+    "yaw_deg_right": -30
+  },
+  {
+    "id": 21,
+    "code": "LF",
+    "xy": [
+      -0.0647047613,
+      0.2414814566
+    ],
+    "length": 2,
+    "yaw_deg_right": -15
+  },
+  {
+    "id": 22,
+    "code": "F",
+    "xy": [
+      0.0,
+      0.25
+    ],
+    "length": 1,
+    "yaw_deg_right": 0
+  },
+  {
+    "id": 23,
+    "code": "RF",
+    "xy": [
+      0.0647047613,
+      0.2414814566
+    ],
+    "length": 2,
+    "yaw_deg_right": 15
+  },
+  {
+    "id": 24,
+    "code": "RRF",
+    "xy": [
+      0.125,
+      0.2165063509
+    ],
+    "length": 3,
+    "yaw_deg_right": 30
+  },
+  {
+    "id": 25,
+    "code": "RRRF",
+    "xy": [
+      0.1767766953,
+      0.1767766953
+    ],
+    "length": 4,
+    "yaw_deg_right": 45
+  },
+  {
+    "id": 26,
+    "code": "LLLL",
+    "length": 4,
+    "xy": [
+      0.0,
+      0.0
+    ],
+    "yaw_deg_right": -60
+  },
+  {
+    "id": 27,
+    "code": "LLLLL",
+    "length": 5,
+    "xy": [
+      0.0,
+      0.0
+    ],
+    "yaw_deg_right": -75
+  },
+  {
+    "id": 28,
+    "code": "LLLLLL",
+    "length": 6,
+    "xy": [
+      0.0,
+      0.0
+    ],
+    "yaw_deg_right": -90
+  },
+  {
+    "id": 29,
+    "code": "RRRR",
+    "length": 4,
+    "xy": [
+      0.0,
+      0.0
+    ],
+    "yaw_deg_right": 60
+  },
+  {
+    "id": 30,
+    "code": "RRRRR",
+    "length": 5,
+    "xy": [
+      0.0,
+      0.0
+    ],
+    "yaw_deg_right": 75
+  },
+  {
+    "id": 31,
+    "code": "RRRRRR",
+    "length": 6,
+    "xy": [
+      0.0,
+      0.0
+    ],
+    "yaw_deg_right": 90
+  }
+]

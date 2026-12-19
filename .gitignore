@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.venv/
+runs/
+data/
+a800_data/
+local_gold/
+*.tar
+*.bin
+*.pt
+*.safetensors
+*.log
